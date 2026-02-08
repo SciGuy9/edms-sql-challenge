@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: plm_challenge_db
+    environment:
+      POSTGRES_DB: plm_edms
+      POSTGRES_USER: engineer
+      POSTGRES_PASSWORD: accelerator
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
